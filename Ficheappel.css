@@ -1,0 +1,27 @@
+body{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+section{
+    margin-bottom: 30px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+button{
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: green;
+}
+input{
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+}
+select{
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+}
